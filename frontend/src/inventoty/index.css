@@ -1,0 +1,148 @@
+.table-bordered-black th,
+.table-bordered-black td {
+  border: 1px solid black !important;
+}
+
+/* Loading Animation */
+.loading-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.spinner {
+  width: 50px;
+  height: 50px;
+  border: 5px solid #f3f3f3;
+  border-top: 5px solid #3498db;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-bottom: 15px;
+}
+
+
+.charts-section {
+  margin-top: 20px;
+}
+
+.charts-row {
+  display: flex;
+  gap: 16px;
+  align-items: stretch;
+
+  /* 🔥 ห้าม wrap */
+  flex-wrap: nowrap;
+}
+
+.chart-container {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 12px;
+  box-shadow: 0.5px 0.5px 2px 2px rgb(179, 179, 179);
+
+  /* 🔥 บังคับครึ่งจอ */
+  width: 50%;
+}
+
+.half-width {
+  flex: 1 1 50%;
+  min-width: 400px;
+}
+
+@media (max-width: 1200px) {
+  .charts-row {
+    flex-wrap: wrap;
+  }
+
+  .chart-container {
+    width: 100%;
+  }
+}
+
+
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.loading-text {
+  font-size: 1.2rem;
+  color: #555;
+  font-weight: 500;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0% {
+    opacity: 0.6;
+  }
+
+  50% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0.6;
+  }
+}
+
+/* Beautiful Header Styling */
+.header-container {
+  background: linear-gradient(135deg, #bdfff3 0%, #c6e2ff, #a8d2ff, #96c9ff, #9bcbff, #7fbdff);
+  padding: 20px 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  border-left: 5px solid #0d6efd;
+  /* Bootstrap primary color or your preferred color */
+  margin-bottom: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: all 0.3s ease;
+}
+
+.header-container:hover {
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+.header-title {
+  margin: 0;
+  color: #2c3e50;
+  font-weight: 700;
+  font-size: 1.8rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.header-back-btn {
+  text-decoration: none;
+  font-weight: 600;
+  padding: 8px 16px;
+  border-radius: 8px;
+  transition: background-color 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.header-back-btn:hover {
+  background-color: rgba(220, 53, 69, 0.1);
+  /* Light red for danger hover */
+  color: #dc3545;
+  /* Bootstrap danger color */
+}
+
+.bg-table{
+   background: linear-gradient(135deg, #bdfff3 0%, #c6e2ff, #a8d2ff, #96c9ff, #9bcbff, #7fbdff);
+}

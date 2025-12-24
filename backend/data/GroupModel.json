@@ -1,0 +1,392 @@
+[
+    {
+        "ITEM_NAME": "SHAFT \"EVANS\"",
+        "MODEL": "EVN",
+        "Group_Model": "SHAFT",
+        "List_Model": 2
+    },
+    {
+        "ITEM_NAME": "SLEEVE \"X3439 L\"",
+        "MODEL": "X3439L",
+        "Group_Model": "SLEEVE",
+        "List_Model": 1
+    },
+    {
+        "ITEM_NAME": "SHAFT \"ROSEWOOD 2D\"",
+        "MODEL": "RWD2",
+        "Group_Model": "SHAFT",
+        "List_Model": 3
+    },
+    {
+        "ITEM_NAME": "SLEEVE \"X2867 R\"",
+        "MODEL": "X2867R",
+        "Group_Model": "SLEEVE",
+        "List_Model": 1
+    },
+    {
+        "ITEM_NAME": "SLEEVE ASSY \"V15CMR 4D\"",
+        "MODEL": "V154",
+        "Group_Model": "SLEEVE",
+        "List_Model": 1
+    },
+    {
+        "ITEM_NAME": "SLEEVE \"V15CMR 1D\"",
+        "MODEL": "V151",
+        "Group_Model": "SLEEVE",
+        "List_Model": 1
+    },
+    {
+        "ITEM_NAME": "SHAFT \"X1780\"",
+        "MODEL": "X1780",
+        "Group_Model": "SHAFT",
+        "List_Model": 2
+    },
+    {
+        "ITEM_NAME": "HUB \"LONGSPEAK 10D\"",
+        "MODEL": "LSP10",
+        "Group_Model": "Hub 3.5 FCC",
+        "List_Model": 1
+    },
+    {
+        "ITEM_NAME": "SHAFT \"CIMARRON 3D\"",
+        "MODEL": "CMR3",
+        "Group_Model": "SHAFT",
+        "List_Model": 1
+    },
+    {
+        "ITEM_NAME": "SLEEVE \"X2977\"",
+        "MODEL": "X2977",
+        "Group_Model": "SLEEVE",
+        "List_Model": 2
+    },
+    {
+        "ITEM_NAME": "SHAFT \"SKYBOLT 3\/4D\"",
+        "MODEL": "SKB3",
+        "Group_Model": "SHAFT",
+        "List_Model": 3
+    },
+    {
+        "ITEM_NAME": "SHAFT \"V11 4D\"",
+        "MODEL": "V114",
+        "Group_Model": "SHAFT",
+        "List_Model": 1
+    },
+    {
+        "ITEM_NAME": "HUB \"X3092\"",
+        "MODEL": "X3092",
+        "Group_Model": "Hub FDB FAN",
+        "List_Model": 1
+    },
+    {
+        "ITEM_NAME": "SLEEVE \"ROSEWOOD 2D\"",
+        "MODEL": "RWD2",
+        "Group_Model": "SLEEVE",
+        "List_Model": 3
+    },
+    {
+        "ITEM_NAME": "SHAFT \"X3439\"",
+        "MODEL": "X3439",
+        "Group_Model": "SHAFT",
+        "List_Model": 1
+    },
+    {
+        "ITEM_NAME": "SLEEVE \"V15CMR 2D IRIS\"",
+        "MODEL": "V152D",
+        "Group_Model": "SLEEVE",
+        "List_Model": 3
+    },
+    {
+        "ITEM_NAME": "CONE \"EVANS BP\"",
+        "MODEL": "EVN",
+        "Group_Model": "CONE",
+        "List_Model": 2
+    },
+    {
+        "ITEM_NAME": "HUB \"V11 4D\"",
+        "MODEL": "V114D",
+        "Group_Model": "Hub 3.5 SP",
+        "List_Model": 1
+    },
+    {
+        "ITEM_NAME": "SLEEVE \"CIMARRON BP 4D GWO\"",
+        "MODEL": "CMR4G",
+        "Group_Model": "SLEEVE",
+        "List_Model": 1
+    },
+    {
+        "ITEM_NAME": "SLEEVE \"ROSEWOOD 1D\"",
+        "MODEL": "RWD1",
+        "Group_Model": "SLEEVE",
+        "List_Model": 3
+    },
+    {
+        "ITEM_NAME": "HUB SLEEVE \"M11P 5D\"",
+        "MODEL": "M115D",
+        "Group_Model": "Hub STTCA",
+        "List_Model": 1
+    },
+    {
+        "ITEM_NAME": "SHAFT \"ROSEWOOD 1D\"",
+        "MODEL": "RWD1",
+        "Group_Model": "SHAFT",
+        "List_Model": 3
+    },
+    {
+        "ITEM_NAME": "COUNTERPLATE \"CIMARRON BP 3D\"",
+        "MODEL": "CMR3B",
+        "Group_Model": "COUNTERPLATE",
+        "List_Model": 2
+    },
+    {
+        "ITEM_NAME": "HUB \"CIMARRON BP 4D\"",
+        "MODEL": "CMR4",
+        "Group_Model": "Hub 3.5 SP",
+        "List_Model": 1
+    },
+    {
+        "ITEM_NAME": "SLEEVE \"X3439 R\"",
+        "MODEL": "X3439R",
+        "Group_Model": "SLEEVE",
+        "List_Model": 1
+    },
+    {
+        "ITEM_NAME": "BUSHING \"M11P 5D\"",
+        "MODEL": "M115",
+        "Group_Model": "Bushing",
+        "List_Model": 2
+    },
+    {
+        "ITEM_NAME": "SLEEVE ASSY \"CIMARRON BP 4D\"",
+        "MODEL": "CMR4D",
+        "Group_Model": "SLEEVE",
+        "List_Model": 1
+    },
+    {
+        "ITEM_NAME": "SLEEVE ASSY \"CIMARRON BP 3D GWO\"",
+        "MODEL": "CMR3G",
+        "Group_Model": "SLEEVE",
+        "List_Model": 1
+    },
+    {
+        "ITEM_NAME": "SHAFT \"X3296\"",
+        "MODEL": "X3296",
+        "Group_Model": "SHAFT",
+        "List_Model": 1
+    },
+    {
+        "ITEM_NAME": "SHAFT \"M11P 5D STTCA\"",
+        "MODEL": "M115",
+        "Group_Model": "SHAFT",
+        "List_Model": 2
+    },
+    {
+        "ITEM_NAME": "OUTER RING(1AS-1970)",
+        "MODEL": "OTR11",
+        "Group_Model": "OUTER RING",
+        "List_Model": 1
+    },
+    {
+        "ITEM_NAME": "CASE \"CIMARRON BP 3D\"",
+        "MODEL": "CMR3B",
+        "Group_Model": "CASE",
+        "List_Model": 2
+    },
+    {
+        "ITEM_NAME": "SHAFT \"V15CMR 2D IRIS\"",
+        "MODEL": "V152D",
+        "Group_Model": "SHAFT",
+        "List_Model": 3
+    },
+    {
+        "ITEM_NAME": "CASE \"CIMARRON BP 4D\"",
+        "MODEL": "CMR4B",
+        "Group_Model": "CASE",
+        "List_Model": 1
+    },
+    {
+        "ITEM_NAME": "HUB SLEEVE \"SKYBOLT 4D\"",
+        "MODEL": "SKB4",
+        "Group_Model": "Hub STTCA",
+        "List_Model": 1
+    },
+    {
+        "ITEM_NAME": "COUNTERPLATE \"V15CMR 2D IRIS\"",
+        "MODEL": "V152",
+        "Group_Model": "COUNTERPLATE",
+        "List_Model": 1
+    },
+    {
+        "ITEM_NAME": "HUB \"X2674\/X3067\"",
+        "MODEL": "X2674",
+        "Group_Model": "Hub FDB FAN",
+        "List_Model": 1
+    },
+    {
+        "ITEM_NAME": "HUB \"X2867\"",
+        "MODEL": "X2867",
+        "Group_Model": "Hub FDB FAN",
+        "List_Model": 1
+    },
+    {
+        "ITEM_NAME": "SHAFT \"X2977\"",
+        "MODEL": "X2977",
+        "Group_Model": "SHAFT",
+        "List_Model": 2
+    },
+    {
+        "ITEM_NAME": "SHAFT \"CIMARRON 5D\"",
+        "MODEL": "CMR5",
+        "Group_Model": "SHAFT",
+        "List_Model": 1
+    },
+    {
+        "ITEM_NAME": "BUSHING \"X2676\/X3092\"",
+        "MODEL": "X2676",
+        "Group_Model": "Bushing",
+        "List_Model": 1
+    },
+    {
+        "ITEM_NAME": "HUB ASSY \"CIMARRON BP 5D\"",
+        "MODEL": "CMRBP",
+        "Group_Model": "Hub 3.5 FCC",
+        "List_Model": 2
+    },
+    {
+        "ITEM_NAME": "HUB \"V15CMR-2D\"",
+        "MODEL": "V152D",
+        "Group_Model": "Hub 3.5 SP",
+        "List_Model": 3
+    },
+    {
+        "ITEM_NAME": "HUB SLEEVE \"SKYBOLT 3D\"",
+        "MODEL": "SKB3",
+        "Group_Model": "Hub STTCA",
+        "List_Model": 3
+    },
+    {
+        "ITEM_NAME": "HUB \"CIMARRON BP 5D\"",
+        "MODEL": "CMRBP",
+        "Group_Model": "Hub 3.5 SP",
+        "List_Model": 2
+    },
+    {
+        "ITEM_NAME": "INNER RING \"INNER RING 041\"",
+        "MODEL": "INR041",
+        "Group_Model": "INNER RING",
+        "List_Model": 1
+    },
+    {
+        "ITEM_NAME": "SHAFT \"V11 1D\"",
+        "MODEL": "V11",
+        "Group_Model": "SHAFT",
+        "List_Model": 1
+    },
+    {
+        "ITEM_NAME": "SHAFT \"SKYBOLT 1D\"",
+        "MODEL": "SKB1",
+        "Group_Model": "SHAFT",
+        "List_Model": 2
+    },
+    {
+        "ITEM_NAME": "BUSHING \"X3067\"",
+        "MODEL": "X3067",
+        "Group_Model": "Bushing",
+        "List_Model": 1
+    },
+    {
+        "ITEM_NAME": "HUB \"SKYBOLT 2D\"",
+        "MODEL": "SKB2",
+        "Group_Model": "Supplier",
+        "List_Model": 1
+    },
+    {
+        "ITEM_NAME": "SLEEVE \"SKYBOLT 1D\"",
+        "MODEL": "SKB1",
+        "Group_Model": "SLEEVE",
+        "List_Model": 2
+    },
+    {
+        "ITEM_NAME": "HUB \"SUMMIT 10D\"",
+        "MODEL": "SMT10D",
+        "Group_Model": "HUB \"SUMMIT 10D\"",
+        "List_Model": 1
+    },
+    {
+        "ITEM_NAME": "INNER RING \"INNER RING 701\"",
+        "MODEL": "INR701",
+        "Group_Model": "INNER RING",
+        "List_Model": 2
+    },
+    {
+        "ITEM_NAME": "BUSHING \"X1780\"",
+        "MODEL": "X1780",
+        "Group_Model": "Bushing",
+        "List_Model": 2
+    },
+    {
+        "ITEM_NAME": "INNER RING \"INNER RING 702\"",
+        "MODEL": "INR702",
+        "Group_Model": "INNER RING",
+        "List_Model": 2
+    },
+    {
+        "ITEM_NAME": "HUB \"ROSEWOOD 2D\"",
+        "MODEL": "RWD2",
+        "Group_Model": "Hub 2.5 STT7",
+        "List_Model": 3
+    },
+    {
+        "ITEM_NAME": "HUB \"ROSEWOOD 1D\"",
+        "MODEL": "RWD1",
+        "Group_Model": "Hub 2.5 STT7",
+        "List_Model": 3
+    },
+    {
+        "ITEM_NAME": "SLEEVE \"X2867 CW L\"",
+        "MODEL": "X2867L",
+        "Group_Model": "SLEEVE",
+        "List_Model": 1
+    },
+    {
+        "ITEM_NAME": "BUSHING \"SKYBOLT 3D\"",
+        "MODEL": "SKB3",
+        "Group_Model": "Bushing",
+        "List_Model": 3
+    },
+    {
+        "ITEM_NAME": "SHAFT \"X2689\"",
+        "MODEL": "X2689",
+        "Group_Model": "SHAFT",
+        "List_Model": 3
+    },
+    {
+        "ITEM_NAME": "HUB \"X2689\"",
+        "MODEL": "X2689",
+        "Group_Model": "Hub FDB FAN",
+        "List_Model": 3
+    },
+    {
+        "ITEM_NAME": "INNER RING",
+        "MODEL": "INR701",
+        "Group_Model": "INNER RING",
+        "List_Model": 2
+    },
+    {
+        "ITEM_NAME": "INNER RING",
+        "MODEL": "INR702",
+        "Group_Model": "INNER RING",
+        "List_Model": 2
+    },
+    {
+        "ITEM_NAME": "INNER RING \"INNER RING 042\"",
+        "MODEL": "INR042",
+        "Group_Model": "INNER RING",
+        "List_Model": 1
+    },
+    {
+        "ITEM_NAME": "BUSHING \"X2689\"",
+        "MODEL": "X2689",
+        "Group_Model": "Bushing",
+        "List_Model": 3
+    }
+]

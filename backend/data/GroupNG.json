@@ -1,0 +1,1567 @@
+[
+    {
+        "NG_Code": "M003",
+        "Ng_Name": "TOP TOWER DENT",
+        "Group_Code": "DENT ALL"
+    },
+    {
+        "NG_Code": "M013",
+        "Ng_Name": "OD TOWER DENT",
+        "Group_Code": "DENT ALL"
+    },
+    {
+        "NG_Code": "M017",
+        "Ng_Name": "OD TOWER \"C\" OD TOWER DENT",
+        "Group_Code": "DENT ALL"
+    },
+    {
+        "NG_Code": "M023",
+        "Ng_Name": "TOP DENT",
+        "Group_Code": "DENT ALL"
+    },
+    {
+        "NG_Code": "M053",
+        "Ng_Name": "OD DISK DENT",
+        "Group_Code": "DENT ALL"
+    },
+    {
+        "NG_Code": "M057",
+        "Ng_Name": "OD DISK \"C\" OD DISK DENT",
+        "Group_Code": "DENT ALL"
+    },
+    {
+        "NG_Code": "M059",
+        "Ng_Name": "DENT BEFORE FINISH CUT",
+        "Group_Code": "DENT ALL"
+    },
+    {
+        "NG_Code": "M073",
+        "Ng_Name": "FLANGE DENT",
+        "Group_Code": "DENT ALL"
+    },
+    {
+        "NG_Code": "M083",
+        "Ng_Name": "OD FLANGE DENT",
+        "Group_Code": "DENT ALL"
+    },
+    {
+        "NG_Code": "M087",
+        "Ng_Name": "OD FLANGE \"C\" OD FLANGE DENT",
+        "Group_Code": "DENT ALL"
+    },
+    {
+        "NG_Code": "M093",
+        "Ng_Name": "OD UNDER FLANGE DENT",
+        "Group_Code": "DENT ALL"
+    },
+    {
+        "NG_Code": "M097",
+        "Ng_Name": "OD UNDER FLANGE \"C\" DENT",
+        "Group_Code": "DENT ALL"
+    },
+    {
+        "NG_Code": "M103",
+        "Ng_Name": "BOTTOM DENT",
+        "Group_Code": "DENT ALL"
+    },
+    {
+        "NG_Code": "M107",
+        "Ng_Name": "BOTTOM \"C\" DENT",
+        "Group_Code": "DENT ALL"
+    },
+    {
+        "NG_Code": "M113",
+        "Ng_Name": "ID MAGNET DENT",
+        "Group_Code": "DENT ALL"
+    },
+    {
+        "NG_Code": "M123",
+        "Ng_Name": "MAGNET SEAT DENT",
+        "Group_Code": "DENT ALL"
+    },
+    {
+        "NG_Code": "M133",
+        "Ng_Name": "COIL\/CAP AREA DENT",
+        "Group_Code": "DENT ALL"
+    },
+    {
+        "NG_Code": "M143",
+        "Ng_Name": "OD TUBE DENT",
+        "Group_Code": "DENT ALL"
+    },
+    {
+        "NG_Code": "M153",
+        "Ng_Name": "BOTTOM TUBE DENT",
+        "Group_Code": "DENT ALL"
+    },
+    {
+        "NG_Code": "M163",
+        "Ng_Name": "ID BEARING DENT",
+        "Group_Code": "DENT ALL"
+    },
+    {
+        "NG_Code": "M173",
+        "Ng_Name": "BEARING\/CAP SEAT DENT",
+        "Group_Code": "DENT ALL"
+    },
+    {
+        "NG_Code": "M183",
+        "Ng_Name": "ID SHAFT DENT",
+        "Group_Code": "DENT ALL"
+    },
+    {
+        "NG_Code": "M193",
+        "Ng_Name": "ID TOWER DENT",
+        "Group_Code": "DENT ALL"
+    },
+    {
+        "NG_Code": "M233",
+        "Ng_Name": "YOKE\/SLEEVE\/BUSHING DENT",
+        "Group_Code": "DENT ALL"
+    },
+    {
+        "NG_Code": "M24A",
+        "Ng_Name": "GROOVE TOP HUB DENT",
+        "Group_Code": "DENT ALL"
+    },
+    {
+        "NG_Code": "M243",
+        "Ng_Name": "UNDER FLANGE DENT",
+        "Group_Code": "DENT ALL"
+    },
+    {
+        "NG_Code": "M333",
+        "Ng_Name": "YOKE SEAT DENT",
+        "Group_Code": "DENT ALL"
+    },
+    {
+        "NG_Code": "M353",
+        "Ng_Name": "ID YOKE DENT",
+        "Group_Code": "DENT ALL"
+    },
+    {
+        "NG_Code": "YY31",
+        "Ng_Name": "DENT BEFORE FINISH CUT",
+        "Group_Code": "DENT ALL"
+    },
+    {
+        "NG_Code": "L059",
+        "Ng_Name": "NOT ENOUGH PART",
+        "Group_Code": "OTHER"
+    },
+    {
+        "NG_Code": "YY06",
+        "Ng_Name": "KEEP CHANGED CUTTER",
+        "Group_Code": "OTHER"
+    },
+    {
+        "NG_Code": "YY13",
+        "Ng_Name": "MAINTENANCE CHECKING",
+        "Group_Code": "OTHER"
+    },
+    {
+        "NG_Code": "YY15",
+        "Ng_Name": "HARDNESS CHECKING",
+        "Group_Code": "OTHER"
+    },
+    {
+        "NG_Code": "YY16",
+        "Ng_Name": "PULL TEST\/PUSH OUT FORCE CHECK",
+        "Group_Code": "OTHER"
+    },
+    {
+        "NG_Code": "YY17",
+        "Ng_Name": "SKIP PROCESS",
+        "Group_Code": "OTHER"
+    },
+    {
+        "NG_Code": "YY18",
+        "Ng_Name": "ELECTRIC OFF",
+        "Group_Code": "OTHER"
+    },
+    {
+        "NG_Code": "YY19",
+        "Ng_Name": "DROP PART",
+        "Group_Code": "OTHER"
+    },
+    {
+        "NG_Code": "YY21",
+        "Ng_Name": "DEAD STOCK",
+        "Group_Code": "OTHER"
+    },
+    {
+        "NG_Code": "YY22",
+        "Ng_Name": "LOOSE PART\/MATERIAL NG",
+        "Group_Code": "OTHER"
+    },
+    {
+        "NG_Code": "YY23",
+        "Ng_Name": "PART N.G. FROM SUPPLIER",
+        "Group_Code": "OTHER"
+    },
+    {
+        "NG_Code": "YY24",
+        "Ng_Name": "QC CHECK & SCRAP",
+        "Group_Code": "OTHER QC\/PROD CHECKING"
+    },
+    {
+        "NG_Code": "YY25",
+        "Ng_Name": "TOOLING BROKEN",
+        "Group_Code": "OTHER"
+    },
+    {
+        "NG_Code": "YY28",
+        "Ng_Name": "PARA B\/CONFIRM",
+        "Group_Code": "OTHER"
+    },
+    {
+        "NG_Code": "YY29",
+        "Ng_Name": "OLD REVISION",
+        "Group_Code": "OTHER"
+    },
+    {
+        "NG_Code": "YY32",
+        "Ng_Name": "ALARM NG",
+        "Group_Code": "OTHER"
+    },
+    {
+        "NG_Code": "YY88",
+        "Ng_Name": "DEAD STOCK SAMPLE ENGINEER",
+        "Group_Code": "OTHER"
+    },
+    {
+        "NG_Code": "YY90",
+        "Ng_Name": "OTHER HUB",
+        "Group_Code": "OTHER"
+    },
+    {
+        "NG_Code": "YY93",
+        "Ng_Name": "OTHER SCRAP",
+        "Group_Code": "OTHER"
+    },
+    {
+        "NG_Code": "YY94",
+        "Ng_Name": "FIBER",
+        "Group_Code": "OTHER"
+    },
+    {
+        "NG_Code": "YY95",
+        "Ng_Name": "RTV FROM CUSTOMER",
+        "Group_Code": "OTHER"
+    },
+    {
+        "NG_Code": "M002",
+        "Ng_Name": "TOP TOWER CUT NG",
+        "Group_Code": "CUT NG"
+    },
+    {
+        "NG_Code": "M012",
+        "Ng_Name": "OD TOWER CUT NG",
+        "Group_Code": "CUT NG"
+    },
+    {
+        "NG_Code": "M022",
+        "Ng_Name": "TOP CUT NG",
+        "Group_Code": "CUT NG"
+    },
+    {
+        "NG_Code": "M052",
+        "Ng_Name": "OD DISK CUT NG",
+        "Group_Code": "CUT NG"
+    },
+    {
+        "NG_Code": "M066",
+        "Ng_Name": "UNDERCUT FLANGE CUT NG",
+        "Group_Code": "CUT NG"
+    },
+    {
+        "NG_Code": "M072",
+        "Ng_Name": "FLANGE CUT NG",
+        "Group_Code": "CUT NG"
+    },
+    {
+        "NG_Code": "M082",
+        "Ng_Name": "OD FLANGE CUT NG",
+        "Group_Code": "CUT NG"
+    },
+    {
+        "NG_Code": "M092",
+        "Ng_Name": "OD UNDER FLANGE CUT NG",
+        "Group_Code": "CUT NG"
+    },
+    {
+        "NG_Code": "M102",
+        "Ng_Name": "BOTTOM CUT NG",
+        "Group_Code": "CUT NG"
+    },
+    {
+        "NG_Code": "M112",
+        "Ng_Name": "ID MAGNET CUT NG",
+        "Group_Code": "CUT NG"
+    },
+    {
+        "NG_Code": "M122",
+        "Ng_Name": "MAGNET SEAT CUT NG",
+        "Group_Code": "CUT NG"
+    },
+    {
+        "NG_Code": "M132",
+        "Ng_Name": "COIL\/CAP AREA CUT NG",
+        "Group_Code": "CUT NG"
+    },
+    {
+        "NG_Code": "M142",
+        "Ng_Name": "OD TUBE CUT NG",
+        "Group_Code": "CUT NG"
+    },
+    {
+        "NG_Code": "M152",
+        "Ng_Name": "BOTTOM TUBE CUT NG",
+        "Group_Code": "CUT NG"
+    },
+    {
+        "NG_Code": "M162",
+        "Ng_Name": "ID BEARING CUT NG",
+        "Group_Code": "CUT NG"
+    },
+    {
+        "NG_Code": "M172",
+        "Ng_Name": "BEARING\/CAP SEAT CUT NG",
+        "Group_Code": "CUT NG"
+    },
+    {
+        "NG_Code": "M182",
+        "Ng_Name": "ID SHAFT CUT NG",
+        "Group_Code": "CUT NG"
+    },
+    {
+        "NG_Code": "M192",
+        "Ng_Name": "ID TOWER CUT NG",
+        "Group_Code": "CUT NG"
+    },
+    {
+        "NG_Code": "M232",
+        "Ng_Name": "YOKE\/SLEEVE\/BUSHING CUT NG",
+        "Group_Code": "CUT NG"
+    },
+    {
+        "NG_Code": "M242",
+        "Ng_Name": "UNDER FLANGE CUT NG",
+        "Group_Code": "CUT NG"
+    },
+    {
+        "NG_Code": "M249",
+        "Ng_Name": "GROOVE TOP HUB CUT NG",
+        "Group_Code": "CUT NG"
+    },
+    {
+        "NG_Code": "M332",
+        "Ng_Name": "YOKE SEAT CUT NG",
+        "Group_Code": "CUT NG"
+    },
+    {
+        "NG_Code": "M352",
+        "Ng_Name": "ID YOKE CUT NG",
+        "Group_Code": "CUT NG"
+    },
+    {
+        "NG_Code": "K021",
+        "Ng_Name": "ID TOWER O\/S",
+        "Group_Code": "ID\/OD NG"
+    },
+    {
+        "NG_Code": "K022",
+        "Ng_Name": "ID TOWER U\/S",
+        "Group_Code": "ID\/OD NG"
+    },
+    {
+        "NG_Code": "K053",
+        "Ng_Name": "OD DISK TAPER",
+        "Group_Code": "ID\/OD NG"
+    },
+    {
+        "NG_Code": "K081",
+        "Ng_Name": "OD FLANGE O\/S",
+        "Group_Code": "ID\/OD NG"
+    },
+    {
+        "NG_Code": "K082",
+        "Ng_Name": "OD FLANGE U\/S",
+        "Group_Code": "ID\/OD NG"
+    },
+    {
+        "NG_Code": "K083",
+        "Ng_Name": "OD UNDER FLANGE O\/S",
+        "Group_Code": "ID\/OD NG"
+    },
+    {
+        "NG_Code": "K084",
+        "Ng_Name": "OD UNDER FLANGE U\/S",
+        "Group_Code": "ID\/OD NG"
+    },
+    {
+        "NG_Code": "K091",
+        "Ng_Name": "ID MAGNET O\/S",
+        "Group_Code": "ID\/OD NG"
+    },
+    {
+        "NG_Code": "K092",
+        "Ng_Name": "ID MAGNET U\/S",
+        "Group_Code": "ID\/OD NG"
+    },
+    {
+        "NG_Code": "K093",
+        "Ng_Name": "ID MAGNET TAPER",
+        "Group_Code": "ID\/OD NG"
+    },
+    {
+        "NG_Code": "K101",
+        "Ng_Name": "OD TUBE O\/S",
+        "Group_Code": "ID\/OD NG"
+    },
+    {
+        "NG_Code": "K102",
+        "Ng_Name": "OD TUBE U\/S",
+        "Group_Code": "ID\/OD NG"
+    },
+    {
+        "NG_Code": "K103",
+        "Ng_Name": "OD TUBE TAPER",
+        "Group_Code": "ID\/OD NG"
+    },
+    {
+        "NG_Code": "K111",
+        "Ng_Name": "ID BEARING O\/S",
+        "Group_Code": "ID\/OD NG"
+    },
+    {
+        "NG_Code": "K112",
+        "Ng_Name": "ID BEARING U\/S",
+        "Group_Code": "ID\/OD NG"
+    },
+    {
+        "NG_Code": "K113",
+        "Ng_Name": "ID BEARING TAPER",
+        "Group_Code": "ID\/OD NG"
+    },
+    {
+        "NG_Code": "K161",
+        "Ng_Name": "ID YOKE O\/S",
+        "Group_Code": "ID\/OD NG"
+    },
+    {
+        "NG_Code": "K162",
+        "Ng_Name": "ID YOKE U\/S",
+        "Group_Code": "ID\/OD NG"
+    },
+    {
+        "NG_Code": "K163",
+        "Ng_Name": "ID YOKE TAPER",
+        "Group_Code": "ID\/OD NG"
+    },
+    {
+        "NG_Code": "K171",
+        "Ng_Name": "OD TOWER O\/S",
+        "Group_Code": "ID\/OD NG"
+    },
+    {
+        "NG_Code": "K172",
+        "Ng_Name": "OD TOWER U\/S",
+        "Group_Code": "ID\/OD NG"
+    },
+    {
+        "NG_Code": "M165",
+        "Ng_Name": "ID BEARING STEP",
+        "Group_Code": "OTHER VISUAL NG 1"
+    },
+    {
+        "NG_Code": "M175",
+        "Ng_Name": "BEARING\/CAP SEAT STEP",
+        "Group_Code": "OTHER VISUAL NG 1"
+    },
+    {
+        "NG_Code": "M176",
+        "Ng_Name": "BEARING\/CAP SEAT NO BEARING SE",
+        "Group_Code": "OTHER VISUAL NG 1"
+    },
+    {
+        "NG_Code": "M185",
+        "Ng_Name": "ID SHAFT STEP",
+        "Group_Code": "OTHER VISUAL NG 1"
+    },
+    {
+        "NG_Code": "M195",
+        "Ng_Name": "ID TOWER STEP",
+        "Group_Code": "OTHER VISUAL NG 1"
+    },
+    {
+        "NG_Code": "M222",
+        "Ng_Name": "ALL SURFACE CRACK",
+        "Group_Code": "OTHER VISUAL NG 1"
+    },
+    {
+        "NG_Code": "M224",
+        "Ng_Name": "ALL SURFACE POROSITY",
+        "Group_Code": "OTHER VISUAL NG 1"
+    },
+    {
+        "NG_Code": "M22C",
+        "Ng_Name": "ALL SURFACE CHIP IN HUB",
+        "Group_Code": "OTHER VISUAL NG 1"
+    },
+    {
+        "NG_Code": "M235",
+        "Ng_Name": "YOKE\/SLEEVE\/BUSHING STEP",
+        "Group_Code": "OTHER VISUAL NG 1"
+    },
+    {
+        "NG_Code": "M236",
+        "Ng_Name": "YOKE\/SLEEVE\/BUSHING INCOMPLETE",
+        "Group_Code": "OTHER VISUAL NG 1"
+    },
+    {
+        "NG_Code": "M237",
+        "Ng_Name": "YOKE\/SLEEVE\/BUSHING GAP",
+        "Group_Code": "OTHER VISUAL NG 1"
+    },
+    {
+        "NG_Code": "M238",
+        "Ng_Name": "YOKE\/SLEEVE\/BUSHING BEND",
+        "Group_Code": "OTHER VISUAL NG 1"
+    },
+    {
+        "NG_Code": "M23B",
+        "Ng_Name": "YOKE NICKLE PLATING NG",
+        "Group_Code": "OTHER VISUAL NG 1"
+    },
+    {
+        "NG_Code": "M23C",
+        "Ng_Name": "YOKE ADHESIVE NG",
+        "Group_Code": "OTHER VISUAL NG 1"
+    },
+    {
+        "NG_Code": "M23E",
+        "Ng_Name": "YOKE\/SLEEVE\/BUSHING CHIP IN",
+        "Group_Code": "OTHER VISUAL NG 1"
+    },
+    {
+        "NG_Code": "M245",
+        "Ng_Name": "UNDER FLANGE STEP",
+        "Group_Code": "OTHER VISUAL NG 1"
+    },
+    {
+        "NG_Code": "M24C",
+        "Ng_Name": "GROOVE TOP HUB STEP",
+        "Group_Code": "OTHER VISUAL NG 1"
+    },
+    {
+        "NG_Code": "M335",
+        "Ng_Name": "YOKE SEAT STEP",
+        "Group_Code": "OTHER VISUAL NG 1"
+    },
+    {
+        "NG_Code": "M355",
+        "Ng_Name": "ID YOKE STEP",
+        "Group_Code": "OTHER VISUAL NG 1"
+    },
+    {
+        "NG_Code": "M105",
+        "Ng_Name": "BOTTOM STEP",
+        "Group_Code": "OTHER VISUAL NG 2"
+    },
+    {
+        "NG_Code": "M115",
+        "Ng_Name": "ID MAGNET STEP",
+        "Group_Code": "OTHER VISUAL NG 2"
+    },
+    {
+        "NG_Code": "M125",
+        "Ng_Name": "MAGNET SEAT STEP",
+        "Group_Code": "OTHER VISUAL NG 2"
+    },
+    {
+        "NG_Code": "M165",
+        "Ng_Name": "ID BEARING STEP",
+        "Group_Code": "OTHER VISUAL NG 2"
+    },
+    {
+        "NG_Code": "M175",
+        "Ng_Name": "BEARING\/CAP SEAT STEP",
+        "Group_Code": "OTHER VISUAL NG 2"
+    },
+    {
+        "NG_Code": "M176",
+        "Ng_Name": "BEARING\/CAP SEAT NO BEARING SE",
+        "Group_Code": "OTHER VISUAL NG 2"
+    },
+    {
+        "NG_Code": "M185",
+        "Ng_Name": "ID SHAFT STEP",
+        "Group_Code": "OTHER VISUAL NG 2"
+    },
+    {
+        "NG_Code": "M195",
+        "Ng_Name": "ID TOWER STEP",
+        "Group_Code": "OTHER VISUAL NG 2"
+    },
+    {
+        "NG_Code": "M222",
+        "Ng_Name": "ALL SURFACE CRACK",
+        "Group_Code": "OTHER VISUAL NG 2"
+    },
+    {
+        "NG_Code": "M224",
+        "Ng_Name": "ALL SURFACE POROSITY",
+        "Group_Code": "OTHER VISUAL NG 2"
+    },
+    {
+        "NG_Code": "M22C",
+        "Ng_Name": "ALL SURFACE CHIP IN HUB",
+        "Group_Code": "OTHER VISUAL NG 2"
+    },
+    {
+        "NG_Code": "M235",
+        "Ng_Name": "YOKE\/SLEEVE\/BUSHING STEP",
+        "Group_Code": "OTHER VISUAL NG 2"
+    },
+    {
+        "NG_Code": "M236",
+        "Ng_Name": "YOKE\/SLEEVE\/BUSHING INCOMPLETE",
+        "Group_Code": "OTHER VISUAL NG 2"
+    },
+    {
+        "NG_Code": "M237",
+        "Ng_Name": "YOKE\/SLEEVE\/BUSHING GAP",
+        "Group_Code": "OTHER VISUAL NG 2"
+    },
+    {
+        "NG_Code": "M238",
+        "Ng_Name": "YOKE\/SLEEVE\/BUSHING BEND",
+        "Group_Code": "OTHER VISUAL NG 2"
+    },
+    {
+        "NG_Code": "M23B",
+        "Ng_Name": "YOKE NICKLE PLATING NG",
+        "Group_Code": "OTHER VISUAL NG 2"
+    },
+    {
+        "NG_Code": "M23C",
+        "Ng_Name": "YOKE ADHESIVE NG",
+        "Group_Code": "OTHER VISUAL NG 2"
+    },
+    {
+        "NG_Code": "M23E",
+        "Ng_Name": "YOKE\/SLEEVE\/BUSHING CHIP IN",
+        "Group_Code": "OTHER VISUAL NG 2"
+    },
+    {
+        "NG_Code": "M245",
+        "Ng_Name": "UNDER FLANGE STEP",
+        "Group_Code": "OTHER VISUAL NG 2"
+    },
+    {
+        "NG_Code": "M24C",
+        "Ng_Name": "GROOVE TOP HUB STEP",
+        "Group_Code": "OTHER VISUAL NG 2"
+    },
+    {
+        "NG_Code": "M335",
+        "Ng_Name": "YOKE SEAT STEP",
+        "Group_Code": "OTHER VISUAL NG 2"
+    },
+    {
+        "NG_Code": "M355",
+        "Ng_Name": "ID YOKE STEP",
+        "Group_Code": "OTHER VISUAL NG 2"
+    },
+    {
+        "NG_Code": "ZZ02",
+        "Ng_Name": "POROSITY THROUGH AT V\/S 100",
+        "Group_Code": "OTHER VISUAL NG 2"
+    },
+    {
+        "NG_Code": "ZZ03",
+        "Ng_Name": "POROSITY THROUGH AT SORT 200",
+        "Group_Code": "OTHER VISUAL NG 2"
+    },
+    {
+        "NG_Code": "K031",
+        "Ng_Name": "DRILL HOLE \"C\" DRILL HOLE O\/S",
+        "Group_Code": "DRILL\/SCREW NG"
+    },
+    {
+        "NG_Code": "K032",
+        "Ng_Name": "DRILL HOLE \"C\" DRILL HOLE U\/S",
+        "Group_Code": "DRILL\/SCREW NG"
+    },
+    {
+        "NG_Code": "K033",
+        "Ng_Name": "DRILL HOLE DEPTH OF DRILL O\/S",
+        "Group_Code": "DRILL\/SCREW NG"
+    },
+    {
+        "NG_Code": "K034",
+        "Ng_Name": "DRILL HOLE DEPTH OF DRILL U\/S",
+        "Group_Code": "DRILL\/SCREW NG"
+    },
+    {
+        "NG_Code": "K035",
+        "Ng_Name": "DRILL HOLE PLUG GAUGE O\/S",
+        "Group_Code": "DRILL\/SCREW NG"
+    },
+    {
+        "NG_Code": "K036",
+        "Ng_Name": "DRILL HOLE PLUG GAUGE U\/S",
+        "Group_Code": "DRILL\/SCREW NG"
+    },
+    {
+        "NG_Code": "K041",
+        "Ng_Name": "SCREW HOLE \"C\" SCREW HOLE O\/S",
+        "Group_Code": "DRILL\/SCREW NG"
+    },
+    {
+        "NG_Code": "K042",
+        "Ng_Name": "SCREW HOLE \"C\" SCREW HOLE U\/S",
+        "Group_Code": "DRILL\/SCREW NG"
+    },
+    {
+        "NG_Code": "K043",
+        "Ng_Name": "SCREW HOLE DEPTH O\/S",
+        "Group_Code": "DRILL\/SCREW NG"
+    },
+    {
+        "NG_Code": "K044",
+        "Ng_Name": "SCREW HOLE DEPTH U\/S",
+        "Group_Code": "DRILL\/SCREW NG"
+    },
+    {
+        "NG_Code": "K045",
+        "Ng_Name": "SCREW HOLE PLUG GAUGE O\/S",
+        "Group_Code": "DRILL\/SCREW NG"
+    },
+    {
+        "NG_Code": "K046",
+        "Ng_Name": "SCREW HOLE PLUG GAUGE U\/S",
+        "Group_Code": "DRILL\/SCREW NG"
+    },
+    {
+        "NG_Code": "K047",
+        "Ng_Name": "SCREW HOLE SCREW GAUGE O\/S",
+        "Group_Code": "DRILL\/SCREW NG"
+    },
+    {
+        "NG_Code": "K048",
+        "Ng_Name": "SCREW HOLE SCREW GAUGE U\/S",
+        "Group_Code": "DRILL\/SCREW NG"
+    },
+    {
+        "NG_Code": "K049",
+        "Ng_Name": "SCREW HOLE DEPTH OF DRILL O\/S",
+        "Group_Code": "DRILL\/SCREW NG"
+    },
+    {
+        "NG_Code": "K04A",
+        "Ng_Name": "SCREW HOLE DEPTH OF DRILL U\/S",
+        "Group_Code": "DRILL\/SCREW NG"
+    },
+    {
+        "NG_Code": "K211",
+        "Ng_Name": "PITCH CIRCLE DIA. O\/S",
+        "Group_Code": "DRILL\/SCREW NG"
+    },
+    {
+        "NG_Code": "K212",
+        "Ng_Name": "PITCH CIRCLE DIA. U\/S",
+        "Group_Code": "DRILL\/SCREW NG"
+    },
+    {
+        "NG_Code": "M031",
+        "Ng_Name": "DRILL HOLE DOUBLE DRILL HOLE",
+        "Group_Code": "DRILL\/SCREW NG"
+    },
+    {
+        "NG_Code": "M032",
+        "Ng_Name": "DRILL HOLE DRILL BURR",
+        "Group_Code": "DRILL\/SCREW NG"
+    },
+    {
+        "NG_Code": "M034",
+        "Ng_Name": "DRILL HOLE C.DRILL BURR",
+        "Group_Code": "DRILL\/SCREW NG"
+    },
+    {
+        "NG_Code": "M035",
+        "Ng_Name": "DRILL HOLE C.DRILL UNBALANCE",
+        "Group_Code": "DRILL\/SCREW NG"
+    },
+    {
+        "NG_Code": "M036",
+        "Ng_Name": "DRILL HOLE DRILL STEP",
+        "Group_Code": "DRILL\/SCREW NG"
+    },
+    {
+        "NG_Code": "M037",
+        "Ng_Name": "DRILL HOLE PROTRUDE HOLE",
+        "Group_Code": "DRILL\/SCREW NG"
+    },
+    {
+        "NG_Code": "M038",
+        "Ng_Name": "DRILL HOLE BACK CHAMFER BURR",
+        "Group_Code": "DRILL\/SCREW NG"
+    },
+    {
+        "NG_Code": "M039",
+        "Ng_Name": "DRILL HOLE NO DRILL HOLE",
+        "Group_Code": "DRILL\/SCREW NG"
+    },
+    {
+        "NG_Code": "M041",
+        "Ng_Name": "SCREW HOLE DOUBLE SCREW HOLE",
+        "Group_Code": "DRILL\/SCREW NG"
+    },
+    {
+        "NG_Code": "M042",
+        "Ng_Name": "SCREW HOLE THREAD BURR",
+        "Group_Code": "DRILL\/SCREW NG"
+    },
+    {
+        "NG_Code": "M043",
+        "Ng_Name": "SCREW HOLE CHIP IN SCREW HOLE",
+        "Group_Code": "DRILL\/SCREW NG"
+    },
+    {
+        "NG_Code": "M044",
+        "Ng_Name": "SCREW HOLE C.SCREW HOLE BURR",
+        "Group_Code": "DRILL\/SCREW NG"
+    },
+    {
+        "NG_Code": "M045",
+        "Ng_Name": "SCREW HOLE C SCREW HOLE UNBALA",
+        "Group_Code": "DRILL\/SCREW NG"
+    },
+    {
+        "NG_Code": "M046",
+        "Ng_Name": "SCREW HOLE TAP TOUCHING BT HOL",
+        "Group_Code": "DRILL\/SCREW NG"
+    },
+    {
+        "NG_Code": "M047",
+        "Ng_Name": "SCREW HOLE BACK CHAMFER BURR",
+        "Group_Code": "DRILL\/SCREW NG"
+    },
+    {
+        "NG_Code": "M048",
+        "Ng_Name": "SCREW HOLE NO SCREW HOLE",
+        "Group_Code": "DRILL\/SCREW NG"
+    },
+    {
+        "NG_Code": "M049",
+        "Ng_Name": "SCREW HOLE NO THREAD IN SCREW",
+        "Group_Code": "DRILL\/SCREW NG"
+    },
+    {
+        "NG_Code": "M03A",
+        "Ng_Name": "DRILL HOLE\"C\"DRILL SL TOP BURR",
+        "Group_Code": "DRILL\/SCREW NG"
+    },
+    {
+        "NG_Code": "M03B",
+        "Ng_Name": "DRILL HOLE\"C\"DRILL SL B\/T BURR",
+        "Group_Code": "DRILL\/SCREW NG"
+    },
+    {
+        "NG_Code": "M03C",
+        "Ng_Name": "DRILL HOLE DRILL SLEEVE BURR",
+        "Group_Code": "DRILL\/SCREW NG"
+    },
+    {
+        "NG_Code": "NG Code",
+        "Ng_Name": "Ng Name",
+        "Group_Code": "Group Code"
+    },
+    {
+        "NG_Code": "M004",
+        "Ng_Name": "TOP TOWER SCRATCH",
+        "Group_Code": "SCRATCH ALL"
+    },
+    {
+        "NG_Code": "M014",
+        "Ng_Name": "OD TOWER SCRATCH",
+        "Group_Code": "SCRATCH ALL"
+    },
+    {
+        "NG_Code": "M024",
+        "Ng_Name": "TOP SCRATCH",
+        "Group_Code": "SCRATCH ALL"
+    },
+    {
+        "NG_Code": "M054",
+        "Ng_Name": "OD DISK SCRATCH",
+        "Group_Code": "SCRATCH ALL"
+    },
+    {
+        "NG_Code": "M074",
+        "Ng_Name": "FLANGE SCRATCH",
+        "Group_Code": "SCRATCH ALL"
+    },
+    {
+        "NG_Code": "M084",
+        "Ng_Name": "OD FLANGE SCRATCH",
+        "Group_Code": "SCRATCH ALL"
+    },
+    {
+        "NG_Code": "M094",
+        "Ng_Name": "OD UNDER FLANGE SCRATCH",
+        "Group_Code": "SCRATCH ALL"
+    },
+    {
+        "NG_Code": "M104",
+        "Ng_Name": "BOTTOM SCRATCH",
+        "Group_Code": "SCRATCH ALL"
+    },
+    {
+        "NG_Code": "M114",
+        "Ng_Name": "ID MAGNET SCRATCH",
+        "Group_Code": "SCRATCH ALL"
+    },
+    {
+        "NG_Code": "M124",
+        "Ng_Name": "MAGNET SEAT SCRATCH",
+        "Group_Code": "SCRATCH ALL"
+    },
+    {
+        "NG_Code": "M134",
+        "Ng_Name": "COIL\/CAP AREA SCRATCH",
+        "Group_Code": "SCRATCH ALL"
+    },
+    {
+        "NG_Code": "M144",
+        "Ng_Name": "OD TUBE SCRATCH",
+        "Group_Code": "SCRATCH ALL"
+    },
+    {
+        "NG_Code": "M154",
+        "Ng_Name": "BOTTOM TUBE SCRATCH",
+        "Group_Code": "SCRATCH ALL"
+    },
+    {
+        "NG_Code": "M164",
+        "Ng_Name": "ID BEARING SCRATCH",
+        "Group_Code": "SCRATCH ALL"
+    },
+    {
+        "NG_Code": "M174",
+        "Ng_Name": "BEARING\/CAP SEAT SCRATCH",
+        "Group_Code": "SCRATCH ALL"
+    },
+    {
+        "NG_Code": "M184",
+        "Ng_Name": "ID SHAFT SCRATCH",
+        "Group_Code": "SCRATCH ALL"
+    },
+    {
+        "NG_Code": "M194",
+        "Ng_Name": "ID TOWER SCRATCH",
+        "Group_Code": "SCRATCH ALL"
+    },
+    {
+        "NG_Code": "M234",
+        "Ng_Name": "YOKE\/SLEEVE\/BUSHING SCRATCH",
+        "Group_Code": "SCRATCH ALL"
+    },
+    {
+        "NG_Code": "M24B",
+        "Ng_Name": "GROOVE TOP HUB SCRATCH",
+        "Group_Code": "SCRATCH ALL"
+    },
+    {
+        "NG_Code": "M244",
+        "Ng_Name": "UNDER FLANGE SCRATCH",
+        "Group_Code": "SCRATCH ALL"
+    },
+    {
+        "NG_Code": "M334",
+        "Ng_Name": "YOKE SEAT SCRATCH",
+        "Group_Code": "SCRATCH ALL"
+    },
+    {
+        "NG_Code": "M354",
+        "Ng_Name": "ID YOKE SCRATCH",
+        "Group_Code": "SCRATCH ALL"
+    },
+    {
+        "NG_Code": "K071",
+        "Ng_Name": "FLANGE DIAMETER INSIDE O\/S",
+        "Group_Code": "OTHER DIMENSION NG"
+    },
+    {
+        "NG_Code": "K072",
+        "Ng_Name": "FLANGE DIAMETER INSIDE U\/S",
+        "Group_Code": "OTHER DIMENSION NG"
+    },
+    {
+        "NG_Code": "K073",
+        "Ng_Name": "FLANGE DIAMETER OUTSIDE O\/S",
+        "Group_Code": "OTHER DIMENSION NG"
+    },
+    {
+        "NG_Code": "K074",
+        "Ng_Name": "FLANGE DIAMETER OUTSIDE U\/S",
+        "Group_Code": "OTHER DIMENSION NG"
+    },
+    {
+        "NG_Code": "K121",
+        "Ng_Name": "BEARING\/CAP SEAT INSIDE O\/S",
+        "Group_Code": "OTHER DIMENSION NG"
+    },
+    {
+        "NG_Code": "K122",
+        "Ng_Name": "BEARING\/CAP SEAT INSIDE U\/S",
+        "Group_Code": "OTHER DIMENSION NG"
+    },
+    {
+        "NG_Code": "K123",
+        "Ng_Name": "BEARING\/CAP SEAT OUTSIDE O\/S",
+        "Group_Code": "OTHER DIMENSION NG"
+    },
+    {
+        "NG_Code": "K141",
+        "Ng_Name": "GROOVING ID SHAFT O\/S",
+        "Group_Code": "OTHER DIMENSION NG"
+    },
+    {
+        "NG_Code": "K142",
+        "Ng_Name": "GROOVING ID SHAFT U\/S",
+        "Group_Code": "OTHER DIMENSION NG"
+    },
+    {
+        "NG_Code": "K143",
+        "Ng_Name": "GROOVE ID MAGNET\/YOKE O\/S",
+        "Group_Code": "OTHER DIMENSION NG"
+    },
+    {
+        "NG_Code": "K144",
+        "Ng_Name": "GROOVE ID MAGNET\/YOKE U\/S",
+        "Group_Code": "OTHER DIMENSION NG"
+    },
+    {
+        "NG_Code": "K145",
+        "Ng_Name": "GROOVE OD UNDER FLANGE O\/S",
+        "Group_Code": "OTHER DIMENSION NG"
+    },
+    {
+        "NG_Code": "K146",
+        "Ng_Name": "GROOVE OD UNDER FLANGE U\/S",
+        "Group_Code": "OTHER DIMENSION NG"
+    },
+    {
+        "NG_Code": "K151",
+        "Ng_Name": "MARK \/ DOT O\/S",
+        "Group_Code": "OTHER DIMENSION NG"
+    },
+    {
+        "NG_Code": "K152",
+        "Ng_Name": "MARK \/ DOT U\/S",
+        "Group_Code": "OTHER DIMENSION NG"
+    },
+    {
+        "NG_Code": "K181",
+        "Ng_Name": "CHAMFER O\/S",
+        "Group_Code": "OTHER DIMENSION NG"
+    },
+    {
+        "NG_Code": "K191",
+        "Ng_Name": "RADIUS O\/S",
+        "Group_Code": "OTHER DIMENSION NG"
+    },
+    {
+        "NG_Code": "K192",
+        "Ng_Name": "RADIUS U\/S",
+        "Group_Code": "OTHER DIMENSION NG"
+    },
+    {
+        "NG_Code": "K901",
+        "Ng_Name": "SPECIFICATION OTHER",
+        "Group_Code": "OTHER DIMENSION NG"
+    },
+    {
+        "NG_Code": "K124",
+        "Ng_Name": "BEARING\/CAP SEAT OUTSIDE U\/S",
+        "Group_Code": "OTHER DIMENSION NG"
+    },
+    {
+        "NG_Code": "K182",
+        "Ng_Name": "CHAMFER U\/S",
+        "Group_Code": "OTHER DIMENSION NG"
+    },
+    {
+        "NG_Code": "K221",
+        "Ng_Name": "SLOPE O\/S",
+        "Group_Code": "OTHER DIMENSION NG"
+    },
+    {
+        "NG_Code": "K222",
+        "Ng_Name": "SLOPE U\/S",
+        "Group_Code": "OTHER DIMENSION NG"
+    },
+    {
+        "NG_Code": "K131",
+        "Ng_Name": "ID SHAFT O\/S",
+        "Group_Code": "ID SHAFT O\/S"
+    },
+    {
+        "NG_Code": "K132",
+        "Ng_Name": "ID SHAFT U\/S",
+        "Group_Code": "ID SHAFT U\/S"
+    },
+    {
+        "NG_Code": "K051",
+        "Ng_Name": "OD DISK O\/S",
+        "Group_Code": "OD DISK O\/S"
+    },
+    {
+        "NG_Code": "K052",
+        "Ng_Name": "OD DISK U\/S",
+        "Group_Code": "OD DISK U\/S"
+    },
+    {
+        "NG_Code": "G131",
+        "Ng_Name": "PARALLELISM O\/S",
+        "Group_Code": "PARALLEL"
+    },
+    {
+        "NG_Code": "YY01",
+        "Ng_Name": "CHANGE TOOLING",
+        "Group_Code": "ADJUST MACHINE"
+    },
+    {
+        "NG_Code": "YY02",
+        "Ng_Name": "ADJUST MACHINE",
+        "Group_Code": "ADJUST MACHINE"
+    },
+    {
+        "NG_Code": "YY03",
+        "Ng_Name": "NEW PART SETTING\/SET UP MC",
+        "Group_Code": "ADJUST MACHINE"
+    },
+    {
+        "NG_Code": "YY05",
+        "Ng_Name": "SAMPLE SETTING",
+        "Group_Code": "ADJUST MACHINE"
+    },
+    {
+        "NG_Code": "L509",
+        "Ng_Name": "NOT ENOUGH PART",
+        "Group_Code": "OTHER QC\/PROD CHECKING"
+    },
+    {
+        "NG_Code": "M223",
+        "Ng_Name": "ALL SURFACE INCOMPLETE",
+        "Group_Code": "OTHER QC\/PROD CHECKING"
+    },
+    {
+        "NG_Code": "YY04",
+        "Ng_Name": "M\/C ALARM",
+        "Group_Code": "OTHER QC\/PROD CHECKING"
+    },
+    {
+        "NG_Code": "YY07",
+        "Ng_Name": "CAMERA OVER REJECT",
+        "Group_Code": "OTHER QC\/PROD CHECKING"
+    },
+    {
+        "NG_Code": "YY08",
+        "Ng_Name": "ENGINEER KEEP & CHECK",
+        "Group_Code": "OTHER QC\/PROD CHECKING"
+    },
+    {
+        "NG_Code": "YY09",
+        "Ng_Name": "QC\/SPC CHECKING",
+        "Group_Code": "OTHER QC\/PROD CHECKING"
+    },
+    {
+        "NG_Code": "YY10",
+        "Ng_Name": "ENG CHECKING",
+        "Group_Code": "OTHER QC\/PROD CHECKING"
+    },
+    {
+        "NG_Code": "YY11",
+        "Ng_Name": "PRODUCTION CHECKING",
+        "Group_Code": "OTHER QC\/PROD CHECKING"
+    },
+    {
+        "NG_Code": "YY12",
+        "Ng_Name": "JAPANESE CHECKING",
+        "Group_Code": "OTHER QC\/PROD CHECKING"
+    },
+    {
+        "NG_Code": "YY14",
+        "Ng_Name": "LAB TEST",
+        "Group_Code": "OTHER QC\/PROD CHECKING"
+    },
+    {
+        "NG_Code": "YY20",
+        "Ng_Name": "MIX PART",
+        "Group_Code": "OTHER QC\/PROD CHECKING"
+    },
+    {
+        "NG_Code": "YY26",
+        "Ng_Name": "ID B\/CONFIRM",
+        "Group_Code": "OTHER QC\/PROD CHECKING"
+    },
+    {
+        "NG_Code": "YY27",
+        "Ng_Name": "OD B\/CONFIRM",
+        "Group_Code": "OTHER QC\/PROD CHECKING"
+    },
+    {
+        "NG_Code": "YY30",
+        "Ng_Name": "OK2",
+        "Group_Code": "OTHER QC\/PROD CHECKING"
+    },
+    {
+        "NG_Code": "YY33",
+        "Ng_Name": "PART OFFSET",
+        "Group_Code": "OTHER QC\/PROD CHECKING"
+    },
+    {
+        "NG_Code": "YY34",
+        "Ng_Name": "CHECK TOTAL LENGTH L-SIDE",
+        "Group_Code": "OTHER QC\/PROD CHECKING"
+    },
+    {
+        "NG_Code": "YY35",
+        "Ng_Name": "OK2 FROM M\/C INSPECTION",
+        "Group_Code": "OTHER QC\/PROD CHECKING"
+    },
+    {
+        "NG_Code": "YY89",
+        "Ng_Name": "PART CHANGE TOOL OK",
+        "Group_Code": "OTHER QC\/PROD CHECKING"
+    },
+    {
+        "NG_Code": "YY91",
+        "Ng_Name": "SEPARATE LOT REDUCE HOLD TIME",
+        "Group_Code": "OTHER QC\/PROD CHECKING"
+    },
+    {
+        "NG_Code": "YY92",
+        "Ng_Name": "RUN OUT B\/CONFIRM",
+        "Group_Code": "OTHER QC\/PROD CHECKING"
+    },
+    {
+        "NG_Code": "G011",
+        "Ng_Name": "POSITION O\/S",
+        "Group_Code": "GEOMETRY"
+    },
+    {
+        "NG_Code": "G021",
+        "Ng_Name": "ROUGHNESS O\/S",
+        "Group_Code": "GEOMETRY"
+    },
+    {
+        "NG_Code": "G022",
+        "Ng_Name": null,
+        "Group_Code": "GEOMETRY"
+    },
+    {
+        "NG_Code": "G051",
+        "Ng_Name": "WAVINESS\/HARMONIC",
+        "Group_Code": "GEOMETRY"
+    },
+    {
+        "NG_Code": "G061",
+        "Ng_Name": "FLATNESS",
+        "Group_Code": "GEOMETRY"
+    },
+    {
+        "NG_Code": "G081",
+        "Ng_Name": "TOTAL RUN OUT",
+        "Group_Code": "GEOMETRY"
+    },
+    {
+        "NG_Code": "G091",
+        "Ng_Name": "ROUNDNESS",
+        "Group_Code": "GEOMETRY"
+    },
+    {
+        "NG_Code": "G101",
+        "Ng_Name": "CONCENTRICITY",
+        "Group_Code": "GEOMETRY"
+    },
+    {
+        "NG_Code": "G111",
+        "Ng_Name": "CYLINDICITY",
+        "Group_Code": "GEOMETRY"
+    },
+    {
+        "NG_Code": "G121",
+        "Ng_Name": "PERPENDICULARITY",
+        "Group_Code": "GEOMETRY"
+    },
+    {
+        "NG_Code": "G141",
+        "Ng_Name": "STRAIGHTNESS",
+        "Group_Code": "GEOMETRY"
+    },
+    {
+        "NG_Code": "G901",
+        "Ng_Name": "GEOMETRY OTHER",
+        "Group_Code": "GEOMETRY"
+    },
+    {
+        "NG_Code": "M221",
+        "Ng_Name": "ALL SURFACE CORROSION",
+        "Group_Code": "CONTAM ALL"
+    },
+    {
+        "NG_Code": "M225",
+        "Ng_Name": "ALL SURFACE OIL CONTAM",
+        "Group_Code": "CONTAM ALL"
+    },
+    {
+        "NG_Code": "M226",
+        "Ng_Name": "ALL SURFACE STICKY CONTAM",
+        "Group_Code": "CONTAM ALL"
+    },
+    {
+        "NG_Code": "M227",
+        "Ng_Name": "ALL SURFACE WHITE CONTAM",
+        "Group_Code": "CONTAM ALL"
+    },
+    {
+        "NG_Code": "M228",
+        "Ng_Name": "ALL SURFACE YELLOW CONTAM",
+        "Group_Code": "CONTAM ALL"
+    },
+    {
+        "NG_Code": "M22B",
+        "Ng_Name": "ALL SURFACE RUSTY",
+        "Group_Code": "CONTAM ALL"
+    },
+    {
+        "NG_Code": "M239",
+        "Ng_Name": "YOKE\/SLEEVE\/BUSHING CONTAM",
+        "Group_Code": "CONTAM ALL"
+    },
+    {
+        "NG_Code": "M23A",
+        "Ng_Name": "YOKE\/SLEEVE\/BUSHING RUSTY",
+        "Group_Code": "CONTAM ALL"
+    },
+    {
+        "NG_Code": "M001",
+        "Ng_Name": "TOP TOWER BURR",
+        "Group_Code": "BURR ALL"
+    },
+    {
+        "NG_Code": "M011",
+        "Ng_Name": "OD TOWER BURR",
+        "Group_Code": "BURR ALL"
+    },
+    {
+        "NG_Code": "M016",
+        "Ng_Name": "OD TOWER \"C\" OD TOWER BURR",
+        "Group_Code": "BURR ALL"
+    },
+    {
+        "NG_Code": "M021",
+        "Ng_Name": "TOP BURR",
+        "Group_Code": "BURR ALL"
+    },
+    {
+        "NG_Code": "M051",
+        "Ng_Name": "OD DISK BURR",
+        "Group_Code": "BURR ALL"
+    },
+    {
+        "NG_Code": "M056",
+        "Ng_Name": "OD DISK \"C\" OD DISK BURR",
+        "Group_Code": "BURR ALL"
+    },
+    {
+        "NG_Code": "M065",
+        "Ng_Name": "UNDERCUT FLANGE BURR",
+        "Group_Code": "BURR ALL"
+    },
+    {
+        "NG_Code": "M069",
+        "Ng_Name": "UNDERCUT UNDER FLANGE BURR",
+        "Group_Code": "BURR ALL"
+    },
+    {
+        "NG_Code": "M071",
+        "Ng_Name": "FLANGE BURR",
+        "Group_Code": "BURR ALL"
+    },
+    {
+        "NG_Code": "M081",
+        "Ng_Name": "OD FLANGE BURR",
+        "Group_Code": "BURR ALL"
+    },
+    {
+        "NG_Code": "M086",
+        "Ng_Name": "OD FLANGE \"C\" OD FLANGE BURR",
+        "Group_Code": "BURR ALL"
+    },
+    {
+        "NG_Code": "M091",
+        "Ng_Name": "OD UNDER FLANGE BURR",
+        "Group_Code": "BURR ALL"
+    },
+    {
+        "NG_Code": "M096",
+        "Ng_Name": "OD UNDER FLANGE \"C\" BURR",
+        "Group_Code": "BURR ALL"
+    },
+    {
+        "NG_Code": "M101",
+        "Ng_Name": "BOTTOM BURR",
+        "Group_Code": "BURR ALL"
+    },
+    {
+        "NG_Code": "M106",
+        "Ng_Name": "BOTTOM \"C\" BURR",
+        "Group_Code": "BURR ALL"
+    },
+    {
+        "NG_Code": "M111",
+        "Ng_Name": "ID MAGNET BURRR",
+        "Group_Code": "BURR ALL"
+    },
+    {
+        "NG_Code": "M121",
+        "Ng_Name": "MAGNET SEAT BURR",
+        "Group_Code": "BURR ALL"
+    },
+    {
+        "NG_Code": "M131",
+        "Ng_Name": "COIL\/CAP AREA BURR",
+        "Group_Code": "BURR ALL"
+    },
+    {
+        "NG_Code": "M141",
+        "Ng_Name": "OD TUBE BURR",
+        "Group_Code": "BURR ALL"
+    },
+    {
+        "NG_Code": "M151",
+        "Ng_Name": "BOTTOM TUBE BURR",
+        "Group_Code": "BURR ALL"
+    },
+    {
+        "NG_Code": "M161",
+        "Ng_Name": "ID BEARING BURR",
+        "Group_Code": "BURR ALL"
+    },
+    {
+        "NG_Code": "M171",
+        "Ng_Name": "BEARING\/CAP SEAT BURR",
+        "Group_Code": "BURR ALL"
+    },
+    {
+        "NG_Code": "M181",
+        "Ng_Name": "ID SHAFT BURR",
+        "Group_Code": "BURR ALL"
+    },
+    {
+        "NG_Code": "M191",
+        "Ng_Name": "ID TOWER BURR",
+        "Group_Code": "BURR ALL"
+    },
+    {
+        "NG_Code": "M231",
+        "Ng_Name": "YOKE\/SLEEVE\/BUSHING BURR",
+        "Group_Code": "BURR ALL"
+    },
+    {
+        "NG_Code": "M241",
+        "Ng_Name": "UNDER FLANGE BURR",
+        "Group_Code": "BURR ALL"
+    },
+    {
+        "NG_Code": "M248",
+        "Ng_Name": "GROOVE TOP HUB BURR",
+        "Group_Code": "BURR ALL"
+    },
+    {
+        "NG_Code": "M331",
+        "Ng_Name": "YOKE SEAT BURR",
+        "Group_Code": "BURR ALL"
+    },
+    {
+        "NG_Code": "M351",
+        "Ng_Name": "ID YOKE BURR",
+        "Group_Code": "BURR ALL"
+    },
+    {
+        "NG_Code": "K134",
+        "Ng_Name": "ID DEVIATE",
+        "Group_Code": "ID DEVIATE"
+    },
+    {
+        "NG_Code": "G071",
+        "Ng_Name": "RUN OUT",
+        "Group_Code": "RUN OUT"
+    },
+    {
+        "NG_Code": "K133",
+        "Ng_Name": "ID SHAFT TAPER",
+        "Group_Code": "ID SHAFT TAPER"
+    },
+    {
+        "NG_Code": "U112",
+        "Ng_Name": "ANGLE BOTTOM",
+        "Group_Code": "ANGLE"
+    },
+    {
+        "NG_Code": "U111",
+        "Ng_Name": "ANGLE TOP",
+        "Group_Code": "ANGLE"
+    },
+    {
+        "NG_Code": "K001",
+        "Ng_Name": "LENGTH 1ST CUT O\/S",
+        "Group_Code": "LG NG"
+    },
+    {
+        "NG_Code": "K002",
+        "Ng_Name": "LENGTH 1ST CUT U\/S",
+        "Group_Code": "LG NG"
+    },
+    {
+        "NG_Code": "K003",
+        "Ng_Name": "LENGTH 1ST CUT SLANT",
+        "Group_Code": "LG NG"
+    },
+    {
+        "NG_Code": "K004",
+        "Ng_Name": "LENGTH DRILL-TAP O\/S",
+        "Group_Code": "LG NG"
+    },
+    {
+        "NG_Code": "K005",
+        "Ng_Name": "LENGTH DRILL-TAP U\/S",
+        "Group_Code": "LG NG"
+    },
+    {
+        "NG_Code": "K006",
+        "Ng_Name": "LENGTH DRILL-TAP SLANT",
+        "Group_Code": "LG NG"
+    },
+    {
+        "NG_Code": "K007",
+        "Ng_Name": "LENGTH 2ND CUT O\/S",
+        "Group_Code": "LG NG"
+    },
+    {
+        "NG_Code": "K008",
+        "Ng_Name": "LENGTH 2ND CUT U\/S",
+        "Group_Code": "LG NG"
+    },
+    {
+        "NG_Code": "K009",
+        "Ng_Name": "LENGTH 2ND CUT SLANT",
+        "Group_Code": "LG NG"
+    }
+]
